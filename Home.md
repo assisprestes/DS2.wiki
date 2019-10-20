@@ -1,6 +1,7 @@
 # Bem vindo!!
-## Ao lado menu com opções do projeto
+ Ao lado menu com opções do projeto
 
+## Histórico da Revisão
 Data|Versão|Descrição|Autor 
 -----|------|---------|------- 
 10/19/2019|1.0|Criação do documento|Assis Prestes 
