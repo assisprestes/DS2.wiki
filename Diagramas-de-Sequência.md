@@ -5,3 +5,4 @@
 ![](https://github.com/assisprestes/DS2/blob/master/E-mail%20ou%20CPF%20(OU%20CNPJ)%20encontrado.jpg)
 ## Fluxo Alternativo -Passo 5- Dados Inválidos ou Não Informados
 ![](https://github.com/assisprestes/DS2/blob/master/Dados%20Inv%C3%A1lidos%20ou%20N%C3%A3o%20Informadosajuste.jpg)
+## Fluxo Alternativo -Passo 8- Dados Inválidos ou Não Informados
