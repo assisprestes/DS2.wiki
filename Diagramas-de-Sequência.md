@@ -2,3 +2,4 @@
 ![principal](https://github.com/assisprestes/DS2/blob/master/Sequence%20Diagramajuste.jpg)
 
 ## Fluxo Alternativo – Passo 2 – E-mail ou CPF (OU CNPJ) encontrado
+![](https://github.com/assisprestes/DS2/blob/master/E-mail%20ou%20CPF%20(OU%20CNPJ)%20encontrado.jpg)
