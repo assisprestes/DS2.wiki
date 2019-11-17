@@ -1,2 +1,2 @@
 ## Solicita afiliação
-![](https://github.com/assisprestes/DS2/blob/master/diagrama%20de%20dominio%203.png)
+![](https://github.com/assisprestes/DS2/blob/master/Rede%20mais%20Social.jpg)
