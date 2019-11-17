@@ -7,3 +7,5 @@
 ![](https://github.com/assisprestes/DS2/blob/master/Dados%20Inv%C3%A1lidos%20ou%20N%C3%A3o%20Informadosajuste.jpg)
 ## Fluxo Alternativo -Passo 8- Dados Inválidos ou Não Informados
 ![](https://github.com/assisprestes/DS2/blob/master/habilidades%20e%20interesses.jpg)
+## Fluxo Alternativo -Passo 5- Candidato é CNPJ
+![](https://github.com/assisprestes/DS2/blob/master/Pessoa%20Jur%C3%ADdica.jpg)
