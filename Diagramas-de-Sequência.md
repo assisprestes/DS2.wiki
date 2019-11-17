@@ -11,3 +11,4 @@
 ![](https://github.com/assisprestes/DS2/blob/master/Pessoa%20Jur%C3%ADdica.jpg)
 ## Fluxo Alternativo - Passo 11 – Candidato Não aceita Diretrizes
 ![](https://github.com/assisprestes/DS2/blob/master/N%C3%A3o%20aceite.jpg)
+## Fluxo Alternativo - Passo 15 – Candidato Não acessa Link de Validação no prazo
