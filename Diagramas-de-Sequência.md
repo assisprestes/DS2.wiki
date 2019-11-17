@@ -9,3 +9,5 @@
 ![](https://github.com/assisprestes/DS2/blob/master/habilidades%20e%20interesses.jpg)
 ## Fluxo Alternativo -Passo 5- Candidato é CNPJ
 ![](https://github.com/assisprestes/DS2/blob/master/Pessoa%20Jur%C3%ADdica.jpg)
+## Fluxo Alternativo - Passo 11 – Candidato Não aceita Diretrizes
+![](https://github.com/assisprestes/DS2/blob/master/N%C3%A3o%20aceite.jpg)
